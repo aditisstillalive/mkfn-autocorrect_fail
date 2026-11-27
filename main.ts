@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // One autocorrect fail, written to /output/entry.txt.
 const ENTRY =
-  "Hi all, fire drill at 2pm. It's freezing out there, so please bring your goats. *COATS. Do not bring goats.";
+  "Reminder: Q4 sales funeral review at 3pm. *FUNNEL. Actually, given the numbers, leave it.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
